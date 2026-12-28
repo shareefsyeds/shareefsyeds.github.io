@@ -91,37 +91,37 @@ export const projects: Project[] = [
   },
   {
     slug: 'template',
-    blurb: 'The platform core as a project template: Entra ID sign-in, roles, audit log and 13 integration adapters out of the box. An invoicing app built on it is live for 100+ users.',
+    blurb: 'The platform core as a project template: Entra ID sign-in, roles, audit log and 13 integration adapters out of the box. Four apps are built on it so far.',
     tags: ['Django', 'React', 'Entra ID', 'ECS', 'EKS'],
     title: 'A reusable app template with 13 integration adapters',
     status: 'in use',
-    facts: ['13 integration adapters', '1 app live, 100+ users'],
+    facts: ['13 integration adapters', '4 apps built on it'],
     problem:
       'Every new internal app needed the same things: Entra ID sign-in, roles, an audit log, integrations and a deployment. Rebuilding them for each app would repeat the same work.',
     approach:
       'I extracted the platform core into a project template. A new app starts with sign-in, RBAC, audit log, error tracking, 13 integration adapters and ECS or EKS deployment. Settings and connections live in the database, so they change from an admin screen.',
     result:
-      'A consultant invoicing app built on it is live for 100+ users and replaced a Power Apps app. A reporting app that replaces a UiPath bot is next.',
+      'Four apps are built on it so far. A consultant invoicing app for 200+ users, built to replace a Power Apps app, is in user acceptance testing. A RACI app for 800+ employees and a reporting app that replaces a UiPath bot are in development.',
     caption: 'One template, many apps. Integrations and settings are configured, not coded.',
     stages: [
       { nodes: [{ label: 'Template core', note: 'SSO, RBAC, audit log, error tracking', tone: 'source' }, { label: '13 adapters', note: 'NetSuite, Snowflake, ServiceNow, Jira and more', tone: 'source' }] },
       { via: 'generate', nodes: [{ label: 'New app', note: 'business logic only' }] },
-      { via: 'deploy', nodes: [{ label: 'Invoicing app', note: 'live, 100+ users', tone: 'out' }, { label: 'Reporting app', note: 'in development', tone: 'out' }] },
+      { via: 'deploy', nodes: [{ label: 'Invoicing app', note: '200+ users, in testing', tone: 'out' }, { label: 'Reporting app', note: 'in development', tone: 'out' }] },
     ],
   },
   {
     slug: 'timesheets',
-    blurb: 'Contractors log hours, managers approve, and approved hours reach Snowflake and Certinia in real time instead of a weekly batch. Built with two colleagues, live for about 30 users.',
+    blurb: 'Contractors log hours, managers approve, and approved hours reach Snowflake and Certinia in real time instead of a weekly batch. Built with two colleagues, in production for 50+ users.',
     tags: ['React', 'Fastify', 'Snowflake', 'Terraform'],
     title: 'Contractor timesheets with real-time Snowflake sync',
     status: 'live',
-    facts: ['~30 users', 'UK and Austria', 'one of three engineers'],
+    facts: ['50+ users', 'UK and Austria', 'one of three engineers'],
     problem:
       'Warehouse contractor hours reached finance through a weekly batch job, so data was up to a week old, and the batch had stopped running.',
     approach:
       'A timesheet app where contractors log hours and managers approve them. Approved hours sync from the database to Snowflake in real time and flow on to Certinia. React, Fastify and ECS Fargate, all in Terraform.',
     result:
-      'Live for about 30 contractors and managers. The weekly batch is gone, and finance sees hours as soon as they are approved.',
+      'In production for 50+ users. The weekly batch is gone, and finance sees hours as soon as they are approved.',
     caption: 'From a weekly batch to real time.',
     stages: [
       { nodes: [{ label: 'Contractors', note: 'log weekly hours', tone: 'person' }] },

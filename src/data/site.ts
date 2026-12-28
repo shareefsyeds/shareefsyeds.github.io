@@ -12,7 +12,7 @@ export const experience = [
     years: '2022 to present',
     title: 'Senior Cloud Operations Engineer',
     org: 'Signant Health',
-    note: 'Build and run the internal platform 200+ employees use for access requests, workflow automation, enterprise integrations and AI tooling. I take requirements directly from finance, supply chain, clinical-operations and IT teams and run what I build in production. Started in cloud operations and database administration. Core Contributor every year.',
+    note: 'Build and run the internal platform 250+ employees use for access requests, workflow automation, enterprise integrations and AI tooling. I take requirements directly from finance, supply chain, clinical-operations and IT teams and run what I build in production. Started in cloud operations and database administration. Core Contributor every year.',
     tags: ['Python', 'Django', 'React', 'TypeScript', 'AWS', 'Terraform', 'Kubernetes', 'MCP', 'Bedrock'],
   },
   {
